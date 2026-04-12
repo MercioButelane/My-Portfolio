@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Skills</title>
+
+    <link rel="stylesheet" href="CSS/STYLE.css/header.css" />
+    <link rel="stylesheet" href="CSS/STYLE.css/base.css" />
+    <link rel="stylesheet" href="CSS/STYLE.css/footer.css" />
+    <link rel="stylesheet" href="CSS/general.css" />
+    <link rel="stylesheet" href="CSS/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navLeft">
+          <h1><a href="index.html">My Portfolio</a></h1>
+        </div>
+        <div class="navRight">
+          <div class="menuBtn">
+            <div class="themeBtnContainer">
+              <button class="themeBtn" id="themeToggle">
+                <img
+                  id="themeIcon"
+                  src="ICONS/dark_mode_24dp_E3E3E3_FILL1_wght400_GRAD0_opsz24.svg"
+                  alt="Toggle theme"
+                />
+              </button>
+            </div>
+
+            <button
+              id="menuToggle"
+              aria-expanded="false"
+              aria-controls="menuDropdown"
+            >
+              <img class="menuImg" src="ICONS/hamburger-menu.svg" alt="Menu" />
+            </button>
+            <div class="dropdown-content" id="menuDropdown">
+              <a href="index.html">Home</a>
+              <a href="about.html">About me</a>
+              <a href="skills.html">Skills</a>
+              <a href="projects.html">Projects</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <div class="mySkills">
+        <h1>My Skills</h1>
+      </div>
+      <div class="skillsContainer">
+        <div class="ProgrammingLangCard">
+          <div class="skillsHeader">
+            <h2>Programming Languages</h2>
+          </div>
+          <div class="skillsContent">
+            <ul>
+              <li>JavaScript</li>
+              <li>Python</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="webDevelopmentCard">
+          <div class="skillsHeader">
+            <h2>Web Development</h2>
+          </div>
+          <div class="skillsContent">
+            <ul>
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="databaseManagementCard">
+          <div class="skillsHeader">
+            <h2>Database Management</h2>
+          </div>
+          <div class="skillsContent">
+            <ul>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="versionControlCard">
+          <div class="skHeader">
+            <h2>Version Control</h2>
+          </div>
+          <div class="versionControlContent">
+            <ul>
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footerContainer">
+        <div class="footerNameAndOccupation">
+          <div class="footerName"><h2>Mercio Butelane</h2></div>
+          <div class="middleDot">&#183;</div>
+          <div class="footerOccupation">Software Engineering</div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="JS/theme.js"></script>
+    <script src="JS/main.js" defer></script>
+  </body>
+</html>

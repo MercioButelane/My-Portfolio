@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>About me</title>
+
+    <link rel="stylesheet" href="CSS/STYLE.css/header.css" />
+    <link rel="stylesheet" href="CSS/STYLE.css/base.css" />
+    <link rel="stylesheet" href="CSS/STYLE.css/footer.css" />
+    <link rel="stylesheet" href="CSS/general.css" />
+    <link rel="stylesheet" href="CSS/responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="navLeft">
+          <h1><a href="index.html">My Portfolio</a></h1>
+        </div>
+        <div class="navRight">
+          <div class="menuBtn">
+            <div class="themeBtnContainer">
+              <button class="themeBtn" id="themeToggle">
+                <img
+                  id="themeIcon"
+                  src="ICONS/dark_mode_24dp_E3E3E3_FILL1_wght400_GRAD0_opsz24.svg"
+                  alt="Toggle theme"
+                />
+              </button>
+            </div>
+
+            <button
+              id="menuToggle"
+              aria-expanded="false"
+              aria-controls="menuDropdown"
+            >
+              <img class="menuImg" src="ICONS/hamburger-menu.svg" alt="Menu" />
+            </button>
+            <div class="dropdown-content" id="menuDropdown">
+              <a href="index.html">Home</a>
+              <a href="about.html">About me</a>
+              <a href="skills.html">Skills</a>
+              <a href="projects.html">Projects</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="aboutMain">
+      <section>
+        <div class="aboutMeContainer">
+          <div class="aboutMe"><h1>About Me</h1></div>
+          <div class="aboutMeContent">
+            Hello, Welcome to my portfolio. My name is Mercio Butelane, i course
+            Software Engineering at Midlands State University in Zimbabwe and i
+            aim to become a full stack developer. I have a passion for learning
+            and creating new things, and i am always looking for new
+            opportunities to grow and improve my skills.
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="countersContainer">
+          <div class="projectsCompletedContainer">
+            <div class="projectsCompletedHeader">
+              <h2>Projects Completed</h2>
+            </div>
+            <div class="projectsCompletedContent">2</div>
+          </div>
+
+          <div class="technologiesLearnedContainer">
+            <div class="technologiesLearnedHeader">
+              <h2>Technologies Learned</h2>
+            </div>
+            <div class="technologiesLearnedContent">5</div>
+          </div>
+
+          <div class="codingHoursContainer">
+            <div class="codingHoursHeader">
+              <h2>Coding Hours</h2>
+            </div>
+            <div class="codingHoursContent">100+</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footerContainer">
+        <div class="footerNameAndOccupation">
+          <div class="footerName"><h2>Mercio Butelane</h2></div>
+          <div class="middleDot">&#183;</div>
+          <div class="footerOccupation">Software Engineering</div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="JS/theme.js"></script>
+    <script src="JS/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,140 @@
+@media (min-width: 30rem) {
+  body {
+    padding: 0 15px;
+  }
+
+  nav {
+    left: 15px;
+    right: 15px;
+  }
+}
+
+@media (min-width: 48rem) {
+  body {
+    padding: 0 20px;
+  }
+
+  nav {
+    left: 20px;
+    right: 20px;
+  }
+
+  .menuBtn {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+
+  .dropdown-content {
+    display: flex;
+    position: static;
+    border: none;
+    box-shadow: none;
+    order: -1;
+  }
+
+  .dropdown-content a {
+    padding: 0.5rem;
+    border-right: 1px solid #ddd;
+  }
+
+  .dropdown-content a:last-child {
+    border-right: none;
+  }
+
+  #menuToggle {
+    display: none;
+  }
+
+  /* index.html */
+
+  .indexMain {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 2rem;
+    width: min(100%, 875px);
+    margin: 0 auto;
+  }
+
+  /* about.html */
+
+  .aboutMeContainer {
+    width: min(100%, 875px);
+    margin: 0 auto;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    border: 1px solid black;
+    padding: 1rem;
+    border-radius: 0.5rem;
+  }
+
+  .countersContainer {
+    width: min(100%, 875px);
+    margin: 0 auto;
+  }
+
+  .countersContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* skills.html */
+  .skillsContainer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* projects.html */
+  .myProjects {
+    width: min(100%, 900px);
+    margin: 0 auto;
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+  }
+
+  .projectsContainer {
+    grid-template-columns: repeat(2, 1fr);
+
+    width: min(100%, 900px);
+    margin: 0 auto;
+  }
+
+  /* contact.html */
+
+  .socialMediaContainer {
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    margin-top: 2rem;
+  }
+
+  .socialMedia {
+    display: none;
+  }
+
+  .socialMediaCard {
+    width: 176px;
+    height: 117.6px;
+  }
+}
+
+@media (min-width: 64rem) {
+  body {
+    padding: 0 35px;
+  }
+
+  nav {
+    left: 35px;
+    right: 35px;
+  }
+
+  .mySkills {
+    width: min(100%, 1024px);
+    margin: 0 auto;
+    margin-top: 4rem;
+    margin-bottom: 1rem;
+  }
+
+  .skillsContainer {
+    width: min(100%, 1024px);
+    margin: 0 auto;
+  }
+}

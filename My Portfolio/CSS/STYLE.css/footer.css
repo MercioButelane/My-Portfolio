@@ -1,0 +1,22 @@
+/* Footer */
+footer {
+  display: flex;
+  justify-content: center;
+  bottom: 0px;
+}
+
+.footerNameAndOccupation {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.footerOccupation {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.middleDot {
+  font-size: 1.5rem;
+  border-radius: 50rem;
+}
