@@ -16,10 +16,38 @@
     <header>
       <nav>
         <div class="navLeft">
-          <h1><a href="index.html">My Portfolio</a></h1>
+          <h1><a href="index.html" data-i18n="myPortfolio">My Portfolio</a></h1>
         </div>
         <div class="navRight">
           <div class="menuBtn">
+            <div class="languageSwitcherContainer">
+              <button
+                class="languageSwitcherBtn"
+                id="languageSwitcher"
+                onclick="toggleLanguageDropdown()"
+              >
+                <span id="currentLanguageFlag">🇬🇧</span>
+                <span id="currentLanguageCode">EN</span>
+                <span style="font-size: 12px">▼</span>
+              </button>
+              <div class="languageDropdown" id="languageDropdown">
+                <button
+                  class="languageBtn"
+                  data-lang="en"
+                  onclick="switchLanguage('en')"
+                >
+                  🇬🇧 English
+                </button>
+                <button
+                  class="languageBtn"
+                  data-lang="pt"
+                  onclick="switchLanguage('pt')"
+                >
+                  🇵🇹 Português
+                </button>
+              </div>
+            </div>
+
             <div class="themeBtnContainer">
               <button class="themeBtn" id="themeToggle">
                 <img
@@ -38,11 +66,11 @@
               <img class="menuImg" src="ICONS/hamburger-menu.svg" alt="Menu" />
             </button>
             <div class="dropdown-content" id="menuDropdown">
-              <a href="index.html">Home</a>
-              <a href="about.html">About me</a>
-              <a href="skills.html">Skills</a>
-              <a href="projects.html">Projects</a>
-              <a href="contact.html">Contact</a>
+              <a href="index.html" data-i18n="home">Home</a>
+              <a href="about.html" data-i18n="aboutMe">About me</a>
+              <a href="skills.html" data-i18n="skills">Skills</a>
+              <a href="projects.html" data-i18n="projects">Projects</a>
+              <a href="contact.html" data-i18n="contact">Contact</a>
             </div>
           </div>
         </div>
@@ -51,12 +79,12 @@
 
     <main>
       <div class="mySkills">
-        <h1>My Skills</h1>
+        <h1 data-i18n="mySkills">My Skills</h1>
       </div>
       <div class="skillsContainer">
         <div class="ProgrammingLangCard">
           <div class="skillsHeader">
-            <h2>Programming Languages</h2>
+            <h2 data-i18n="programmingLanguages">Programming Languages</h2>
           </div>
           <div class="skillsContent">
             <ul>
@@ -68,7 +96,7 @@
 
         <div class="webDevelopmentCard">
           <div class="skillsHeader">
-            <h2>Web Development</h2>
+            <h2 data-i18n="webDevelopment">Web Development</h2>
           </div>
           <div class="skillsContent">
             <ul>
@@ -80,7 +108,7 @@
 
         <div class="databaseManagementCard">
           <div class="skillsHeader">
-            <h2>Database Management</h2>
+            <h2 data-i18n="databaseManagement">Database Management</h2>
           </div>
           <div class="skillsContent">
             <ul>
@@ -91,7 +119,7 @@
 
         <div class="versionControlCard">
           <div class="skHeader">
-            <h2>Version Control</h2>
+            <h2 data-i18n="versionControl">Version Control</h2>
           </div>
           <div class="versionControlContent">
             <ul>
@@ -106,17 +134,24 @@
     <footer>
       <div class="footerContainer">
         <div class="footerNameAndOccupation">
-          <div class="footerName"><h2>Mercio Butelane</h2></div>
+          <div class="footerName">
+            <h2 data-i18n="mercioButelane">Mercio Butelane</h2>
+          </div>
           <div class="middleDot">&#183;</div>
-          <div class="footerOccupation">Software Engineering</div>
+          <div class="footerOccupation" data-i18n="softwareEngineering">
+            Software Engineering
+          </div>
         </div>
 
         <div class="copyright">
-          <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+          <p data-i18n="copyright">
+            &copy; 2026 My Portfolio. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
 
+    <script src="JS/language.js"></script>
     <script src="JS/theme.js"></script>
     <script src="JS/main.js" defer></script>
   </body>

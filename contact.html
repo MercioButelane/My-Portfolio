@@ -16,10 +16,38 @@
     <header>
       <nav>
         <div class="navLeft">
-          <h1><a href="index.html">My Portfolio</a></h1>
+          <h1><a href="index.html" data-i18n="myPortfolio">My Portfolio</a></h1>
         </div>
         <div class="navRight">
           <div class="menuBtn">
+            <div class="languageSwitcherContainer">
+              <button
+                class="languageSwitcherBtn"
+                id="languageSwitcher"
+                onclick="toggleLanguageDropdown()"
+              >
+                <span id="currentLanguageFlag">🇬🇧</span>
+                <span id="currentLanguageCode">EN</span>
+                <span style="font-size: 12px">▼</span>
+              </button>
+              <div class="languageDropdown" id="languageDropdown">
+                <button
+                  class="languageBtn"
+                  data-lang="en"
+                  onclick="switchLanguage('en')"
+                >
+                  🇬🇧 English
+                </button>
+                <button
+                  class="languageBtn"
+                  data-lang="pt"
+                  onclick="switchLanguage('pt')"
+                >
+                  🇵🇹 Português
+                </button>
+              </div>
+            </div>
+
             <div class="themeBtnContainer">
               <button class="themeBtn" id="themeToggle">
                 <img
@@ -38,11 +66,11 @@
               <img class="menuImg" src="ICONS/hamburger-menu.svg" alt="Menu" />
             </button>
             <div class="dropdown-content" id="menuDropdown">
-              <a href="index.html">Home</a>
-              <a href="about.html">About me</a>
-              <a href="skills.html">Skills</a>
-              <a href="projects.html">Projects</a>
-              <a href="contact.html">Contact</a>
+              <a href="index.html" data-i18n="home">Home</a>
+              <a href="about.html" data-i18n="aboutMe">About me</a>
+              <a href="skills.html" data-i18n="skills">Skills</a>
+              <a href="projects.html" data-i18n="projects">Projects</a>
+              <a href="contact.html" data-i18n="contact">Contact</a>
             </div>
           </div>
         </div>
@@ -52,7 +80,7 @@
     <main>
       <section class="formSection">
         <div class="sendMessage">
-          <h1>Send a Message</h1>
+          <h1 data-i18n="sendMessage">Send a Message</h1>
         </div>
 
         <div class="formContainer">
@@ -66,6 +94,7 @@
                   id="fname"
                   name="fname"
                   placeholder="First name"
+                  data-i18n="firstName"
                 />
               </div>
 
@@ -75,6 +104,7 @@
                   id="lname"
                   name="lname"
                   placeholder="Last name"
+                  data-i18n="lastName"
                 />
               </div>
             </div>
@@ -85,6 +115,7 @@
                 id="email"
                 name="email"
                 placeholder="name@example.com"
+                data-i18n="email"
               />
             </div>
 
@@ -93,13 +124,14 @@
                 id="message"
                 name="message"
                 placeholder="Your message here..."
+                data-i18n="messageHere"
               ></textarea>
             </div>
 
             <div class="sendMessagesContainer">
               <button class="sendMessageBtn" type="submit">
                 <img src="ICONS/send.png" alt="Send" />
-                <h3>Send Message</h3>
+                <h3 data-i18n="sendMessageBtn">Send Message</h3>
               </button>
             </div>
           </form>
@@ -107,12 +139,16 @@
       </section>
 
       <section class="socialMediaSection">
-        <div class="socialMedia"><h1>Social Media</h1></div>
+        <div class="socialMedia">
+          <h1 data-i18n="socialMedia">Social Media</h1>
+        </div>
         <div class="socialMediaContainer">
           <a href="https://github.com/MercioButelane" target="_blank">
             <div class="socialMediaCard">
               <div>
-                <div class="socialMediaName"><h2>GitHub</h2></div>
+                <div class="socialMediaName">
+                  <h2 data-i18n="github">GitHub</h2>
+                </div>
                 <div class="socialMediaLogo">
                   <img src="ICONS/github.png" alt="GitHub" />
                 </div>
@@ -123,7 +159,9 @@
           <a href="https://wa.me/+258876172548" target="_blank">
             <div class="socialMediaCard">
               <div>
-                <div class="socialMediaName"><h2>WhatsApp</h2></div>
+                <div class="socialMediaName">
+                  <h2 data-i18n="whatsapp">WhatsApp</h2>
+                </div>
                 <div class="socialMediaLogo">
                   <img src="ICONS/logo.png" alt="WhatsApp" />
                 </div>
@@ -134,7 +172,9 @@
           <a href="https://www.linkedin.com/in/mércio-butelane" target="_blank">
             <div class="socialMediaCard">
               <div>
-                <div class="socialMediaName"><h2>LinkedIn</h2></div>
+                <div class="socialMediaName">
+                  <h2 data-i18n="linkedin">LinkedIn</h2>
+                </div>
                 <div class="socialMediaLogo">
                   <img src="ICONS/linkedin.png" alt="LinkedIn" />
                 </div>
@@ -148,17 +188,24 @@
     <footer>
       <div class="footerContainer">
         <div class="footerNameAndOccupation">
-          <div class="footerName"><h2>Mercio Butelane</h2></div>
+          <div class="footerName">
+            <h2 data-i18n="mercioButelane">Mercio Butelane</h2>
+          </div>
           <div class="middleDot">&#183;</div>
-          <div class="footerOccupation">Software Engineering</div>
+          <div class="footerOccupation" data-i18n="softwareEngineering">
+            Software Engineering
+          </div>
         </div>
 
         <div class="copyright">
-          <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+          <p data-i18n="copyright">
+            &copy; 2026 My Portfolio. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
 
+    <script src="JS/language.js"></script>
     <script src="JS/main.js" defer></script>
     <script src="JS/form.js" defer></script>
     <script src="JS/theme.js" defer></script>
