@@ -42,6 +42,62 @@
 
 /* Other styles */
 
+.languageSwitcher {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.languageToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  color: var(--text-color);
+  cursor: pointer;
+  padding: 6px 10px;
+}
+
+.languageDropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+  min-width: 120px;
+  padding: 6px;
+  z-index: 20;
+}
+
+.languageDropdown.show {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.languageBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  color: var(--text-color);
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.languageBtn.active,
+.languageBtn:hover {
+  background-color: var(--bg-color);
+}
+
 /* Navbar */
 nav {
   display: flex;

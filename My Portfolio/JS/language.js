@@ -74,6 +74,18 @@ function toggleLanguageDropdown() {
 
 // Close language dropdown when clicking outside
 document.addEventListener("click", function (event) {
+  const toggleButton = event.target.closest("#languageToggleButton");
+  if (toggleButton) {
+    toggleLanguageDropdown();
+    return;
+  }
+
+  const languageBtn = event.target.closest(".languageBtn[data-lang]");
+  if (languageBtn) {
+    switchLanguage(languageBtn.getAttribute("data-lang"));
+    return;
+  }
+
   const languageSwitcher = document.getElementById("languageSwitcher");
   const dropdown = document.getElementById("languageDropdown");
 
